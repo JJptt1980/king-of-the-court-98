@@ -1,3 +1,5 @@
+[![作者首頁](https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E9%A6%96%E9%A0%81-jjptt1980.github.io-0A84FF)](https://jjptt1980.github.io/)
+
 <p align="center">
   <img src="docs/images/hero.png" alt="單挑之王 98：1 對 1 輪轉單挑場邊記分板" width="100%">
 </p>

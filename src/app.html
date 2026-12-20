@@ -609,7 +609,8 @@ function renderSetup(){
   </section>
   ${ui.confirm==='replace'&&live?`<div class="confirm"><b>還有一場比賽沒打完</b><span class="hint">${esc(liveText)}。要先怎麼處理這場？</span>
     <div class="row"><button class="btn small court" data-act="replaceRecord">記錄後開新局</button><button class="btn small" style="color:var(--bad)" data-act="replaceDrop">不記錄、開新局</button><button class="btn small ghost" data-act="cancel">取消</button></div></div>`:''}
-  <button class="btn go block" data-act="start" ${ps.length<2?'disabled':''}><span class="go-play">▶</span> ${live?'開始新比賽':'開始比賽'}</button>`;
+  <button class="btn go block" data-act="start" ${ps.length<2?'disabled':''}><span class="go-play">▶</span> ${live?'開始新比賽':'開始比賽'}</button>
+  <p class="hint" style="text-align:center"><a href="https://jjptt1980.github.io/" target="_blank" rel="noopener" style="color:inherit">作者首頁</a></p>`;
 }
 
 function renderGame(){
